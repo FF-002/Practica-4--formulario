@@ -1,0 +1,7 @@
+Nombre: flavio 
+Apellidos: ordoñez
+Edad: 20
+Telefono: 9612729246
+Estatura: 160
+Genero: Masculino
+
